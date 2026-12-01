@@ -37,8 +37,8 @@ Host thinkpad-2
 	Hostname 192.168.10.30
 	User mori
 Host thinkpad-1
-	Hostname 192.168.10.29
-	User ori
+	Hostname 192.168.10.40
+	User mori
 Host gb10
 	Hostname 192.168.10.34
 	User ori
