@@ -29,7 +29,8 @@ mount|start)
 
 	mkdir -p ${mntdir}/rhel10
 	#sudo mount -t squashfs ${casketsdir}/casket-20260523-rhel10-no-dotnet.sqfs.xz ${mntdir}/rhel10
-	sudo mount -t squashfs ${casketsdir}/casket-20261115-rhel10-no-dotnet.sqfs.xz ${mntdir}/rhel10
+	#sudo mount -t squashfs ${casketsdir}/casket-20261115-rhel10-no-dotnet.sqfs.xz ${mntdir}/rhel10
+	sudo mount -t squashfs ${casketsdir}/casket-20261128-rhel10-no-dotnet.sqfs.xz ${mntdir}/rhel10
 	;;
 unmount|umount|stop)
 	sudo umount ${mntdir}/rhel7

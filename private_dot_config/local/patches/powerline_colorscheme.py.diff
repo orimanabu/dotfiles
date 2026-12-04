@@ -1,0 +1,13 @@
+--- site-packages/powerline/colorscheme.py.orig	2026-12-04 10:14:33.348753446 +0900
++++ site-packages/powerline/colorscheme.py	2026-12-04 10:16:59.233402451 +0900
+@@ -29,7 +29,9 @@
+ 
+ 	Note: gradient level is not checked for being inside [0, 100] interval.
+ 	'''
+-	return grad_list[int(round(gradient_level * (len(grad_list) - 1) / 100))]
++	idx = int(round(gradient_level * (len(grad_list) - 1) / 100))
++	idx = max(0, min(len(grad_list) - 1, idx))
++	return grad_list[idx]
+ 
+ 
+ class Colorscheme(object):
